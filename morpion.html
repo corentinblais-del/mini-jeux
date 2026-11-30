@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morpion — Pixel Arcade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <span class="surtitre">Joueur ⭕ contre ordinateur ❌</span>
+    <h1>⭕ Morpion</h1>
+  </header>
+
+  <a class="bouton-retour" href="index.html">← Retour à l'accueil</a>
+
+  <main>
+    <section class="zone-jeu">
+      <p class="statut" id="statut">À vous de jouer !</p>
+
+      <!-- Grille 3×3 : chaque case est un bouton, donc accessible au clavier
+           (Tab pour naviguer, Entrée ou Espace pour jouer) et au tactile. -->
+      <div class="morpion-grille" id="grille" aria-label="Grille de morpion">
+        <button class="case-morpion" type="button" aria-label="Case 1"></button>
+        <button class="case-morpion" type="button" aria-label="Case 2"></button>
+        <button class="case-morpion" type="button" aria-label="Case 3"></button>
+        <button class="case-morpion" type="button" aria-label="Case 4"></button>
+        <button class="case-morpion" type="button" aria-label="Case 5"></button>
+        <button class="case-morpion" type="button" aria-label="Case 6"></button>
+        <button class="case-morpion" type="button" aria-label="Case 7"></button>
+        <button class="case-morpion" type="button" aria-label="Case 8"></button>
+        <button class="case-morpion" type="button" aria-label="Case 9"></button>
+      </div>
+
+      <div class="tableau-score">
+        <div><span id="serie">0</span><small>Série en cours</small></div>
+        <div><span id="record">0</span><small>Meilleure série</small></div>
+      </div>
+
+      <div class="actions">
+        <button class="bouton" type="button" id="rejouer">Rejouer</button>
+      </div>
+    </section>
+
+    <section class="regles">
+      <h2>Règles</h2>
+      <p>Vous jouez les <strong>⭕</strong>, l'ordinateur joue les <strong>❌</strong>.
+         Cliquez sur une case vide pour poser votre symbole, puis l'ordinateur joue.
+         Le premier à aligner trois symboles (ligne, colonne ou diagonale) gagne.
+         En cas d'égalité, la partie est nulle et la série en cours est conservée.
+         Une défaite remet votre série de victoires à zéro.</p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <a href="index.html">Retour à l'accueil</a>
+  </footer>
+
+  <script src="js/commun.js"></script>
+  <script src="js/morpion.js"></script>
+</body>
+</html>

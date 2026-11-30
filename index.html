@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Arcade — Mini-jeux dans le navigateur</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <span class="surtitre">Sans installation · Sans compte</span>
+    <h1>🎮 Pixel Arcade</h1>
+    <p>Cinq mini-jeux classiques, jouables directement dans votre navigateur,
+       à la souris, au clavier ou au doigt sur mobile. Vos meilleurs scores
+       sont sauvegardés sur votre appareil.</p>
+  </header>
+
+  <main>
+    <ul class="grille-jeux">
+      <li>
+        <a class="carte-jeu" href="morpion.html">
+          <span class="carte-icone">⭕</span>
+          <span class="carte-nom">Morpion</span>
+          <span class="carte-desc">Alignez trois symboles avant l'ordinateur.</span>
+          <span class="carte-score" data-meilleur-score="morpion" data-unite="victoires d'affilée"></span>
+        </a>
+      </li>
+      <li>
+        <a class="carte-jeu" href="snake.html">
+          <span class="carte-icone">🐍</span>
+          <span class="carte-nom">Snake</span>
+          <span class="carte-desc">Grandissez sans toucher les murs ni vous-même.</span>
+          <span class="carte-score" data-meilleur-score="snake" data-unite="points"></span>
+        </a>
+      </li>
+      <li>
+        <a class="carte-jeu" href="memory.html">
+          <span class="carte-icone">🃏</span>
+          <span class="carte-nom">Memory</span>
+          <span class="carte-desc">Retrouvez toutes les paires de cartes le plus vite possible.</span>
+          <span class="carte-score" data-meilleur-score="memory" data-unite="s" data-inverser="true"></span>
+        </a>
+      </li>
+      <li>
+        <a class="carte-jeu" href="pierre-feuille-ciseaux.html">
+          <span class="carte-icone">✂️</span>
+          <span class="carte-nom">Pierre-Feuille-Ciseaux</span>
+          <span class="carte-desc">Le grand classique contre la machine, en manches gagnantes.</span>
+          <span class="carte-score" data-meilleur-score="pierre-feuille-ciseaux" data-unite="victoires d'affilée"></span>
+        </a>
+      </li>
+      <li>
+        <a class="carte-jeu" href="pong.html">
+          <span class="carte-icone">🏓</span>
+          <span class="carte-nom">Pong</span>
+          <span class="carte-desc">Votre raquette contre l'ordinateur, premier à 5 points.</span>
+          <span class="carte-score" data-meilleur-score="pong" data-unite="points"></span>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="pied">
+    Pixel Arcade — mini-jeux 100 % locaux, aucun trackers, aucune dépendance externe.
+  </footer>
+
+  <script src="js/commun.js"></script>
+</body>
+</html>
