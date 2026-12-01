@@ -306,6 +306,38 @@ a {
   touch-action: none;             /* le glissement du doigt pilote le jeu, pas la page */
 }
 
+/* ----- Memory ----- */
+.memory-grille {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  width: min(360px, 88vw);
+}
+
+.carte-memory {
+  aspect-ratio: 1;
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  background: var(--fond);
+  color: var(--accent-violet);
+  font-size: clamp(1.6rem, 6vw, 2.2rem);
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+.carte-memory:hover:not(.troupee),
+.carte-memory:focus-visible {
+  border-color: var(--accent-violet);
+  transform: scale(1.04);
+}
+
+.carte-memory.troupee {
+  border-color: var(--accent);
+  box-shadow: var(--lueur);
+  color: var(--accent);
+  cursor: default;
+}
+
 /* ----- Pied de page ----- */
 .pied {
   text-align: center;
