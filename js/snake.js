@@ -27,11 +27,11 @@ const ACCELERATION = 3;                              // ms gagnées par pomme ma
 const DUREE_PAS_MINI = 60;                           // vitesse maximale atteignable
 
 const COULEURS = {
-  fond: "#0f1220",
-  grille: "#1b2036",
-  serpent: "#00ff9d",
-  tete: "#7dffc4",
-  pomme: "#ff5470",
+  fond: "#ffffff",
+  grille: "#eceaf5",
+  serpent: "#2fae87",
+  tete: "#67d4ae",
+  pomme: "#e2607a",
 };
 
 /* États possibles de la partie. */

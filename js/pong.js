@@ -36,11 +36,11 @@ const POINTS_POUR_GAGNER = 5;
 const DELAI_SERVICE = 900;             // pause (ms) après chaque point
 
 const COULEURS = {
-  fond: "#0f1220",
-  filet: "#2c3357",
-  joueur: "#00ff9d",
-  ordi: "#8b5cf6",
-  balle: "#e8eaf6",
+  fond: "#ffffff",
+  filet: "#e2dfef",
+  joueur: "#2fae87",
+  ordi: "#8a80f0",
+  balle: "#4a4763",
 };
 
 /* États possibles de la partie. */
