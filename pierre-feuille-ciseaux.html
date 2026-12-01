@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre-Feuille-Ciseaux — Pixel Arcade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <span class="surtitre">Premier à 3 manches contre l'ordinateur</span>
+    <h1>✂️ Pierre-Feuille-Ciseaux</h1>
+  </header>
+
+  <a class="bouton-retour" href="index.html">← Retour à l'accueil</a>
+
+  <main>
+    <section class="zone-jeu">
+      <p class="statut" id="statut">Choisissez votre arme ! Premier à 3 manches gagne le match.</p>
+
+      <!-- Le duel le plus récent : votre choix contre celui de l'ordinateur. -->
+      <p class="duel" id="duel" aria-live="polite">🤜 contre 🤛</p>
+
+      <!-- Les trois armes : des boutons, donc jouables à la souris, au doigt
+           et au clavier (Tab + Entrée, ou raccourcis 1 / 2 / 3). -->
+      <div class="armes">
+        <button class="bouton arme" type="button" data-choix="pierre">🪨<small>Pierre</small></button>
+        <button class="bouton arme" type="button" data-choix="feuille">📄<small>Feuille</small></button>
+        <button class="bouton arme" type="button" data-choix="ciseaux">✂️<small>Ciseaux</small></button>
+      </div>
+
+      <div class="tableau-score">
+        <div><span id="points-joueur">0</span><small>Vous (match)</small></div>
+        <div><span id="points-ordi">0</span><small>Ordinateur (match)</small></div>
+        <div><span id="serie">0</span><small>Matchs gagnés d'affilée</small></div>
+        <div><span id="record">0</span><small>Meilleure série</small></div>
+      </div>
+
+      <div class="actions">
+        <button class="bouton" type="button" id="rejouer">Rejouer</button>
+      </div>
+    </section>
+
+    <section class="regles">
+      <h2>Règles</h2>
+      <p>La <strong>pierre</strong> 🪨 écrase les <strong>ciseaux</strong> ✂️,
+         les <strong>ciseaux</strong> coupent la <strong>feuille</strong> 📄,
+         la <strong>feuille</strong> enveloppe la <strong>pierre</strong> 🪨.
+         Chaque manche gagnée rapporte un point : le premier à <strong>3 points</strong>
+         remporte le match, puis un nouveau match démarre automatiquement. Une
+         égalité ne rapporte de point à personne. Gagnez des matchs d'affilée
+         pour battre votre record, sauvegardé sur votre appareil.</p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <a href="index.html">Retour à l'accueil</a>
+  </footer>
+
+  <script src="js/commun.js"></script>
+  <script src="js/pierre-feuille-ciseaux.js"></script>
+</body>
+</html>
