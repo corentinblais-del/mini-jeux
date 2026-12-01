@@ -296,6 +296,16 @@ a {
   box-shadow: var(--lueur);
 }
 
+/* ----- Snake ----- */
+.canvas-jeu {
+  background: var(--fond);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  width: min(400px, 92vw);        /* reste jouable sur les petits écrans */
+  aspect-ratio: 1;                /* terrain toujours carré */
+  touch-action: none;             /* le glissement du doigt pilote le jeu, pas la page */
+}
+
 /* ----- Pied de page ----- */
 .pied {
   text-align: center;

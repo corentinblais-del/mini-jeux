@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake — Pixel Arcade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <span class="surtitre">Croque les pommes 🍎 sans te mordre</span>
+    <h1>🐍 Snake</h1>
+  </header>
+
+  <a class="bouton-retour" href="index.html">← Retour à l'accueil</a>
+
+  <main>
+    <section class="zone-jeu">
+      <p class="statut" id="statut">Appuyez sur une flèche ou glissez le doigt pour démarrer</p>
+
+      <!-- Le terrain de jeu : un canevas 20 × 20 cases, dessiné entièrement
+           en JavaScript. touch-action: none (voir CSS) empêche la page de
+           défiler pendant les glissements du doigt sur mobile. -->
+      <canvas id="jeu-canvas" class="canvas-jeu" width="400" height="400"
+              aria-label="Terrain de jeu du Snake"></canvas>
+
+      <div class="tableau-score">
+        <div><span id="score">0</span><small>Score</small></div>
+        <div><span id="record">0</span><small>Meilleur score</small></div>
+      </div>
+
+      <div class="actions">
+        <button class="bouton" type="button" id="rejouer">Rejouer</button>
+      </div>
+    </section>
+
+    <section class="regles">
+      <h2>Règles</h2>
+      <p>Déplacez le serpent avec les <strong>flèches du clavier</strong> ou en
+         <strong>glissant le doigt</strong> sur le terrain (mobile). Mangez les
+         🍎 pour grandir et marquer un point. La partie s'arrête si vous touchez
+         un mur ou votre propre corps. Le serpent accélère un peu à chaque
+         pomme. Un appui sur l'écran met le jeu en pause. Votre meilleur score
+         est sauvegardé sur votre appareil.</p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <a href="index.html">Retour à l'accueil</a>
+  </footer>
+
+  <script src="js/commun.js"></script>
+  <script src="js/snake.js"></script>
+</body>
+</html>
