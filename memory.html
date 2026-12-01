@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory — Pixel Arcade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <span class="surtitre">Retournez les cartes et retrouvez les paires</span>
+    <h1>🃏 Memory</h1>
+  </header>
+
+  <a class="bouton-retour" href="index.html">← Retour à l'accueil</a>
+
+  <main>
+    <section class="zone-jeu">
+      <p class="statut" id="statut">Retournez une première carte pour démarrer le chronomètre !</p>
+
+      <!-- Grille de 16 cartes (8 paires), générée et mélangée en JavaScript.
+           Chaque carte est un bouton : jouable à la souris, au doigt et au
+           clavier (Tab pour se déplacer, Entrée ou Espace pour retourner). -->
+      <div class="memory-grille" id="grille-memory" aria-label="Grille de memory"></div>
+
+      <div class="tableau-score">
+        <div><span id="temps">0</span><small>Temps (s)</small></div>
+        <div><span id="coups">0</span><small>Coups</small></div>
+        <div><span id="record">—</span><small>Record (s)</small></div>
+      </div>
+
+      <div class="actions">
+        <button class="bouton" type="button" id="rejouer">Rejouer</button>
+      </div>
+    </section>
+
+    <section class="regles">
+      <h2>Règles</h2>
+      <p>16 cartes sont posées face cachée : <strong>8 paires</strong> à retrouver.
+         Retournez deux cartes à la fois — si elles sont identiques, elles restent
+         visibles, sinon elles se recachent. Le chronomètre démarre à la première
+         carte retournée et s'arrête quand les 8 paires sont trouvées. Votre
+         <strong>meilleur temps</strong> est sauvegardé sur votre appareil : essayez
+         de le battre !</p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <a href="index.html">Retour à l'accueil</a>
+  </footer>
+
+  <script src="js/commun.js"></script>
+  <script src="js/memory.js"></script>
+</body>
+</html>
