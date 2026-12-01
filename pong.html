@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pong — Pixel Arcade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <span class="surtitre">Votre raquette contre l'ordinateur</span>
+    <h1>🏓 Pong</h1>
+  </header>
+
+  <a class="bouton-retour" href="index.html">← Retour à l'accueil</a>
+
+  <main>
+    <section class="zone-jeu">
+      <p class="statut" id="statut">Déplacez la souris, le doigt ou les flèches ↑↓ — cliquez pour lancer !</p>
+
+      <!-- Terrain de jeu : raquette du joueur à gauche, ordinateur à droite.
+           touch-action: none (voir CSS) permet de piloter la raquette au doigt
+           sans faire défiler la page. -->
+      <canvas id="pong-canvas" class="canvas-pong" width="480" height="320"
+              aria-label="Terrain de jeu du Pong"></canvas>
+
+      <div class="tableau-score">
+        <div><span id="points-joueur">0</span><small>Vous (match, 1er à 5)</small></div>
+        <div><span id="points-ordi">0</span><small>Ordinateur</small></div>
+        <div><span id="serie">0</span><small>Matchs gagnés d'affilée</small></div>
+        <div><span id="record">0</span><small>Meilleure série</small></div>
+      </div>
+
+      <div class="actions">
+        <button class="bouton" type="button" id="rejouer">Rejouer</button>
+      </div>
+    </section>
+
+    <section class="regles">
+      <h2>Règles</h2>
+      <p>Déplacez votre raquette (à gauche) avec la <strong>souris</strong>, le
+         <strong>doigt</strong> ou les <strong>flèches ↑↓</strong> du clavier.
+         La balle rebondit sur les murs du haut et du bas : si elle passe derrière
+         une raquette, l'adversaire marque un point. Le premier à <strong>5 points</strong>
+         gagne le match, puis un nouveau match démarre automatiquement. La balle
+         accélère à chaque échange. Un clic/tap sur le terrain met le jeu en pause.
+         Gagnez des matchs d'affilée pour battre votre record, sauvegardé sur votre appareil.</p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <a href="index.html">Retour à l'accueil</a>
+  </footer>
+
+  <script src="js/commun.js"></script>
+  <script src="js/pong.js"></script>
+</body>
+</html>
