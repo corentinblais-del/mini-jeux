@@ -382,6 +382,17 @@ a {
   text-align: center;
 }
 
+/* ----- Pong ----- */
+.canvas-pong {
+  background: var(--fond);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  width: min(480px, 92vw);        /* reste jouable sur les petits écrans */
+  aspect-ratio: 3 / 2;            /* terrain au format du canvas 480 × 320 */
+  touch-action: none;             /* le doigt pilote la raquette, pas la page */
+  cursor: none;                   /* la raquette EST le curseur */
+}
+
 /* ----- Pied de page ----- */
 .pied {
   text-align: center;
